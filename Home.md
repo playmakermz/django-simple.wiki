@@ -1,7 +1,8 @@
+***
 Welcome to the django-simple wiki!
-
+***
 Id
-<-------------------->
+
 Halo Teman-teman
 selamat datang di "django simple project"
 
